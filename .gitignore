@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Application output
+logs/
+output/
+
+# Packaging
+build/
+dist/
+*.spec
+
+# Local settings captured by the screenshot tool
+*.ini
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

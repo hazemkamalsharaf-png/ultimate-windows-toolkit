@@ -1,0 +1,1250 @@
+{
+  "1 Check/1 Bios Check.ps1": {
+    "title_en": "BIOS Check",
+    "description_ar": "افتح بحثاً عن طراز اللوحة الأم واطبع إرشادات ضبط BIOS وأعد التشغيل إلى البرنامج الثابت.",
+    "description_en": "Opens a motherboard model search, prints BIOS tuning guidance, and reboots into firmware.",
+    "tags": [
+      "bios",
+      "firmware",
+      "hardware"
+    ],
+    "risk": "Low",
+    "restart": true
+  },
+  "1 Check/2 Storage Check.ps1": {
+    "title_en": "Storage Check",
+    "description_ar": "اعرض نسبة المساحة الحرة لكل وحدة تخزين ثم افتح File Explorer.",
+    "description_en": "Reports free space percentage for each volume and opens File Explorer.",
+    "tags": [
+      "storage",
+      "disk",
+      "diagnostics"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "1 Check/3 Ram Check.ps1": {
+    "title_en": "RAM Check",
+    "description_ar": "نزّل أداة CPU-Z واعرض قنوات الرام وفتحاتها وملفات تعريفها للفحص.",
+    "description_en": "Downloads CPU-Z and lists RAM channel, slot, and profile checks.",
+    "tags": [
+      "ram",
+      "cpuz",
+      "diagnostics"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "1 Check/4 Gpu Check.ps1": {
+    "title_en": "GPU Check",
+    "description_ar": "نزّل أداة GPU-Z واعرض فحوص PCIe وResizable BAR ومنفذ التركيب.",
+    "description_en": "Downloads GPU-Z and lists PCIe, resizable BAR, and slot checks.",
+    "tags": [
+      "gpu",
+      "gpuz",
+      "diagnostics"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "1 Check/5 Storage Ram Cpu Test & Bench.ps1": {
+    "title_en": "Storage, RAM & CPU Test & Bench",
+    "description_ar": "نزّل أداة OCCT لإجراء اختبار ضغط وقياس أداء للتخزين والرام والمعالج.",
+    "description_en": "Downloads OCCT to stress-test and benchmark storage, RAM, and CPU.",
+    "tags": [
+      "occt",
+      "benchmark",
+      "cpu"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "1 Check/6 Gpu Test & Bench.ps1": {
+    "title_en": "GPU Test & Bench",
+    "description_ar": "نزّل أداة FurMark وفكّ ضغطها لتشغيل اختبارات ضغط وقياس أداء GPU.",
+    "description_en": "Downloads FurMark and extracts it to run GPU stress tests and benchmarks.",
+    "tags": [
+      "gpu",
+      "furmark",
+      "benchmark"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "2 Refresh/1 Factory Reset.ps1": {
+    "title_en": "Factory Reset",
+    "description_ar": "افتح صفحة استرداد Windows لإعادة ضبط الجهاز بالكامل إلى حالة المصنع.",
+    "description_en": "Opens the Windows recovery settings page to reset the PC.",
+    "tags": [
+      "recovery",
+      "reset",
+      "settings"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "2 Refresh/2 Account Local.ps1": {
+    "title_en": "Local Account",
+    "description_ar": "افتح أداة netplwiz لإدارة حسابات المستخدمين المحلية وإعدادات تسجيل الدخول.",
+    "description_en": "Opens netplwiz to manage local user accounts and sign-in.",
+    "tags": [
+      "account",
+      "netplwiz",
+      "users"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "2 Refresh/3 Reinstall.ps1": {
+    "title_en": "Windows Reinstall",
+    "description_ar": "نزّل أداة Media Creation Tool من Microsoft لإنشاء وسائط تثبيت Windows 10 أو 11.",
+    "description_en": "Downloads Microsoft's Media Creation Tool for Windows 10 or 11.",
+    "tags": [
+      "reinstall",
+      "windows",
+      "installer"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "2 Refresh/4 Autounattend.ps1": {
+    "title_en": "Autounattend Generator",
+    "description_ar": "أنشئ ملف autounattend.xml يتجاوز شاشة OOBE وفحوص TPM ومتطلبات العتاد.",
+    "description_en": "Generates an autounattend.xml with OOBE, TPM, and hardware check bypasses.",
+    "tags": [
+      "unattend",
+      "deployment",
+      "usb"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "2 Refresh/5 Updates Drivers Block.ps1": {
+    "title_en": "Block Updates & Drivers",
+    "description_ar": "عطّل تحديثات Windows وتحديثات السواقات عبر مفاتيح السياسة أو سكربتات إعداد USB.",
+    "description_en": "Blocks Windows Update and driver updates through policy keys or USB setup scripts.",
+    "tags": [
+      "updates",
+      "drivers",
+      "policy"
+    ],
+    "risk": "Medium",
+    "restart": true
+  },
+  "2 Refresh/6 Network Driver.ps1": {
+    "title_en": "Network Driver",
+    "description_ar": "افتح بحثاً على Google عن طراز اللوحة الأم للعثور على سواقات الشبكة المناسبة.",
+    "description_en": "Opens a Google search for the motherboard model to find network drivers.",
+    "tags": [
+      "network",
+      "driver",
+      "motherboard"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "2 Refresh/7 To Bios.ps1": {
+    "title_en": "Restart to BIOS",
+    "description_ar": "أعد تشغيل الجهاز مباشرة إلى إعدادات البرنامج الثابت UEFI.",
+    "description_en": "Restarts the machine directly into UEFI firmware settings.",
+    "tags": [
+      "bios",
+      "firmware",
+      "restart"
+    ],
+    "risk": "Medium",
+    "restart": true
+  },
+  "3 Setup/1 BitLocker.ps1": {
+    "title_en": "BitLocker",
+    "description_ar": "عطّل BitLocker على الأقراص المشفّرة أو افتح إعدادات تشفير محركات الأقراص.",
+    "description_en": "Disables BitLocker on encrypted volumes or opens BitLocker drive encryption settings.",
+    "tags": [
+      "bitlocker",
+      "encryption",
+      "security"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "3 Setup/2 Memory Compression.ps1": {
+    "title_en": "Memory Compression",
+    "description_ar": "عطّل ضغط الذاكرة في Windows أو فعّله أو اعرض حالته عبر MMAgent.",
+    "description_en": "Disables, enables, or reports Windows memory compression through MMAgent.",
+    "tags": [
+      "memory",
+      "mmagent",
+      "compression"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "3 Setup/3 Convert Home To Pro.ps1": {
+    "title_en": "Home to Pro Upgrade",
+    "description_ar": "انسخ مفتاح Windows Pro العام وافتح مربع حوار التنشيط لترقية الإصدار.",
+    "description_en": "Copies the generic Windows Pro key and opens the activation dialog.",
+    "tags": [
+      "activation",
+      "edition",
+      "license"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "3 Setup/4 Keys.ps1": {
+    "title_en": "Activation Keys",
+    "description_ar": "افتح مستودع Microsoft Activation Scripts للاطلاع على مفاتيح ترخيص Windows.",
+    "description_en": "Opens the Microsoft Activation Scripts repository for Windows license keys.",
+    "tags": [
+      "activation",
+      "license",
+      "keys"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "3 Setup/5 Activation.ps1": {
+    "title_en": "Activation",
+    "description_ar": "افتح صفحة تنشيط Windows لإدخال مفتاح الترخيص وإتمام التفعيل.",
+    "description_en": "Opens the Windows activation settings page for entering a license.",
+    "tags": [
+      "activation",
+      "settings",
+      "license"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "3 Setup/6 Date Language Region Time.ps1": {
+    "title_en": "Date, Language, Region & Time",
+    "description_ar": "افتح صفحة إعدادات التاريخ والوقت واللغة والمنطقة في Windows.",
+    "description_en": "Opens the date, time, language, and region settings page.",
+    "tags": [
+      "locale",
+      "time",
+      "settings"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "3 Setup/7 Startup Apps.ps1": {
+    "title_en": "Startup Apps Settings",
+    "description_ar": "افتح صفحة إعدادات Windows التي تعرض التطبيقات العاملة عند بدء التشغيل.",
+    "description_en": "Opens the Windows settings page listing startup applications.",
+    "tags": [
+      "startup",
+      "settings",
+      "apps"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "3 Setup/8 Startup Apps.ps1": {
+    "title_en": "Startup Apps Task Manager",
+    "description_ar": "افتح Task Manager مباشرة على تبويب تطبيقات بدء التشغيل.",
+    "description_en": "Opens Task Manager directly on its startup apps tab.",
+    "tags": [
+      "startup",
+      "task-manager",
+      "apps"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "3 Setup/9 Background Apps.ps1": {
+    "title_en": "Background Apps",
+    "description_ar": "عطّل تشغيل تطبيقات الخلفية عبر سياسات النظام وقيم التسجيل الخاصة بكل مستخدم.",
+    "description_en": "Disables background app execution through policy and per-user registry values.",
+    "tags": [
+      "background-apps",
+      "privacy",
+      "registry"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "3 Setup/10 Edge Settings.ps1": {
+    "title_en": "Edge Settings",
+    "description_ar": "ثبّت uBlock Origin واحذف خدمات Edge ومهامه وخاصية تسريع بدء التشغيل.",
+    "description_en": "Installs uBlock Origin and removes Edge services, tasks, and startup boost.",
+    "tags": [
+      "edge",
+      "browser",
+      "debloat"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "3 Setup/11 Store Settings.ps1": {
+    "title_en": "Microsoft Store Settings",
+    "description_ar": "أوقف تحديثات تطبيقات Store والتشغيل التلقائي للفيديو وتجارب المتجر المخصّصة.",
+    "description_en": "Stops Store app updates, video autoplay, and personalized Store experiences.",
+    "tags": [
+      "store",
+      "uwp",
+      "privacy"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "3 Setup/12 Updates Pause.ps1": {
+    "title_en": "Pause Windows Updates",
+    "description_ar": "أوقف تحديثات الجودة والميزات في Windows لمدة سنة كاملة.",
+    "description_en": "Pauses Windows quality and feature updates for one year.",
+    "tags": [
+      "updates",
+      "pause",
+      "registry"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "4 Installers/1 Installers.ps1": {
+    "title_en": "App & Launcher Installers",
+    "description_ar": "ثبّت 27 مشغّلاً ومتصفحاً وأداة مع ضبط مخفّف بعد التثبيت.",
+    "description_en": "Installs 27 launchers, browsers, and tools with debloated post-install configuration.",
+    "tags": [
+      "installers",
+      "apps",
+      "debloat"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "4 Installers/2 MSI Afterburner.ps1": {
+    "title_en": "MSI Afterburner",
+    "description_ar": "ثبّت MSI Afterburner وRivaTuner مع إعدادات مضبوطة لكسر السرعة والاختصارات وOSD.",
+    "description_en": "Installs MSI Afterburner and RivaTuner with tuned overclocking, hotkey, and OSD configs.",
+    "tags": [
+      "afterburner",
+      "overclocking",
+      "osd"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "5 Graphics/1 Driver Clean.ps1": {
+    "title_en": "GPU Driver Clean (DDU)",
+    "description_ar": "شغّل Display Driver Uninstaller في الوضع الآمن لإزالة سواقات GPU والصوت والشرائح.",
+    "description_en": "Runs Display Driver Uninstaller in safe mode to purge GPU, audio, and chipset drivers.",
+    "tags": [
+      "ddu",
+      "driver",
+      "gpu"
+    ],
+    "risk": "Medium",
+    "restart": true
+  },
+  "5 Graphics/2 Driver Updated Install.ps1": {
+    "title_en": "Latest GPU Driver Install",
+    "description_ar": "نزّل أحدث مثبّت لسواق الرسوميات من NVIDIA أو AMD أو Intel.",
+    "description_en": "Downloads the latest NVIDIA, AMD, or Intel graphics driver installer.",
+    "tags": [
+      "gpu",
+      "driver",
+      "nvidia"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "5 Graphics/3 Driver Updated Install & Settings.ps1": {
+    "title_en": "Latest GPU Driver + Settings",
+    "description_ar": "ثبّت أحدث سواق GPU واستورد إعدادات NVIDIA أو AMD أو Intel المضبوطة.",
+    "description_en": "Installs the latest GPU driver and imports tuned NVIDIA, AMD, or Intel settings.",
+    "tags": [
+      "gpu",
+      "driver",
+      "settings"
+    ],
+    "risk": "Medium",
+    "restart": true
+  },
+  "5 Graphics/4 Driver Debloat Install & Settings.ps1": {
+    "title_en": "Debloated GPU Driver + Settings",
+    "description_ar": "احذف الخدمات والقياسات (التليمتري) من حزم سواقات GPU ثم استورد الإعدادات المضبوطة.",
+    "description_en": "Strips services and telemetry from GPU driver packages, then imports tuned settings.",
+    "tags": [
+      "gpu",
+      "driver",
+      "debloat"
+    ],
+    "risk": "Low",
+    "restart": true
+  },
+  "5 Graphics/5 Nvidia Settings.ps1": {
+    "title_en": "NVIDIA Settings",
+    "description_ar": "ثبّت NVIDIA Control Panel وProfile Inspector مع ملفات تعريف عامة مضبوطة.",
+    "description_en": "Installs NVIDIA Control Panel and Profile Inspector with tuned global profiles.",
+    "tags": [
+      "nvidia",
+      "gpu",
+      "profile-inspector"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "5 Graphics/6 Amd Settings.ps1": {
+    "title_en": "AMD Settings",
+    "description_ar": "استورد إعدادات AMD Adrenalin المضبوطة للرسوميات والعرض وضبط الأداء.",
+    "description_en": "Imports tuned AMD Adrenalin settings for graphics, display, and performance tuning.",
+    "tags": [
+      "amd",
+      "gpu",
+      "adrenalin"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "5 Graphics/7 Intel Settings.ps1": {
+    "title_en": "Intel Settings",
+    "description_ar": "طبّق إعدادات تسجيل Intel للرسوميات الخاصة بمزامنة الإطار والاستجابة والتحديث المتغيّر.",
+    "description_en": "Applies Intel graphics registry settings for vsync, latency, and variable refresh.",
+    "tags": [
+      "intel",
+      "gpu",
+      "registry"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "5 Graphics/8 Hdcp.ps1": {
+    "title_en": "NVIDIA HDCP",
+    "description_ar": "فعّل HDCP أو عطّله على كل محوّل عرض مثبّت في الجهاز.",
+    "description_en": "Toggles HDCP off or back on for every installed display adapter.",
+    "tags": [
+      "nvidia",
+      "hdcp",
+      "display"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "5 Graphics/9 P0 State.ps1": {
+    "title_en": "NVIDIA P0 State",
+    "description_ar": "اضبط GPU على حالة P0 الثابتة بتعطيل تغيير حالة الطاقة الديناميكي.",
+    "description_en": "Forces the GPU into P0 state by disabling dynamic pstate.",
+    "tags": [
+      "nvidia",
+      "power-state",
+      "gpu"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "5 Graphics/10 Msi Mode.ps1": {
+    "title_en": "MSI Interrupt Mode",
+    "description_ar": "فعّل مقاطعات MSI أو عطّلها على كل محوّل عرض في النظام.",
+    "description_en": "Enables or disables message-signaled interrupts for every display adapter.",
+    "tags": [
+      "gpu",
+      "msi",
+      "interrupts"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "5 Graphics/11 DirectX.ps1": {
+    "title_en": "DirectX Runtime",
+    "description_ar": "نزّل حزمة DirectX end-user runtime وثبّتها بصمت دون أي تدخل.",
+    "description_en": "Downloads and silently installs the DirectX end-user runtime.",
+    "tags": [
+      "directx",
+      "runtime",
+      "install"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "5 Graphics/12 C++.ps1": {
+    "title_en": "Visual C++ Runtimes",
+    "description_ar": "ثبّت حزم Visual C++ Redistributable من 2005 حتى 2022 بصمت.",
+    "description_en": "Silently installs Visual C++ redistributables from 2005 through 2022.",
+    "tags": [
+      "vcredist",
+      "runtime",
+      "install"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "5 Graphics/13 Resolution Refresh Rate.ps1": {
+    "title_en": "Resolution & Refresh Rate",
+    "description_ar": "افتح صفحة إعدادات العرض لضبط الدقة ومعدل تحديث الشاشة.",
+    "description_en": "Opens the display settings page for resolution and refresh rate.",
+    "tags": [
+      "display",
+      "resolution",
+      "settings"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "5 Graphics/14 Hags Windowed.ps1": {
+    "title_en": "HAGS & Windowed Optimization",
+    "description_ar": "افتح إعدادات الرسوميات المتقدمة للتحكم في HAGS وتحسين الألعاب بنمط النافذة.",
+    "description_en": "Opens advanced graphics settings for HAGS and windowed game optimization.",
+    "tags": [
+      "hags",
+      "gpu",
+      "display"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/1 Start Menu Taskbar.ps1": {
+    "title_en": "Start Menu & Taskbar",
+    "description_ar": "طبّق تخطيطاً نظيفاً لقائمة Start وأزل تثبيت عناصر شريط المهام ثم أعد تشغيل Explorer.",
+    "description_en": "Applies a cleaned Start menu layout, unpins taskbar items, and restarts Explorer.",
+    "tags": [
+      "start-menu",
+      "taskbar",
+      "explorer"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/2 Start Menu Layout.ps1": {
+    "title_en": "Start Menu Layout",
+    "description_ar": "فعّل أعلام ميزات قائمة Start الخاصة بـ 25H2 أو 24H2 عبر تجاوزات التسجيل.",
+    "description_en": "Enables the 25H2 or 24H2 Start menu feature flags through registry overrides.",
+    "tags": [
+      "start-menu",
+      "registry",
+      "feature-flags"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/3 Start Menu Shortcuts.ps1": {
+    "title_en": "Start Menu Shortcuts",
+    "description_ar": "أنشئ اختصارات في قائمة Start ومجلد بدء التشغيل وسلة المحذوفات.",
+    "description_en": "Creates Start menu, startup folder, and Recycle Bin shortcuts.",
+    "tags": [
+      "shortcuts",
+      "start-menu",
+      "explorer"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/4 Context Menu.ps1": {
+    "title_en": "Context Menu",
+    "description_ar": "أعد قائمة النقر بزر الماوس الأيمن الكلاسيكية واحذف إدخالات shell الإضافية.",
+    "description_en": "Restores the classic right-click menu and removes extra shell entries.",
+    "tags": [
+      "context-menu",
+      "explorer",
+      "registry"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/5 Theme Black.ps1": {
+    "title_en": "Black Theme",
+    "description_ar": "طبّق سمة داكنة بألوان تمييز سوداء مع تعطيل تأثيرات الشفافية.",
+    "description_en": "Applies a dark theme with black accent colors and transparency disabled.",
+    "tags": [
+      "theme",
+      "dark-mode",
+      "personalization"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/6 Signout Lockscreen Wallpaper Black.ps1": {
+    "title_en": "Black Sign-in Wallpaper",
+    "description_ar": "أنشئ صورة شاشة قفل سوداء وعطّل ضبابية خلفية شاشة تسجيل الدخول.",
+    "description_en": "Creates a black lockscreen image and disables sign-in background blur.",
+    "tags": [
+      "lockscreen",
+      "wallpaper",
+      "personalization"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/7 User Account Pictures Black.ps1": {
+    "title_en": "Black Account Pictures",
+    "description_ar": "استبدل صور جميع حسابات المستخدمين في Windows بصور سوداء صلبة.",
+    "description_en": "Replaces all user account pictures with solid black images.",
+    "tags": [
+      "account",
+      "pictures",
+      "personalization"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/8 Widgets.ps1": {
+    "title_en": "Widgets",
+    "description_ar": "عطّل لوحة Widgets وإدخالها في شريط المهام عبر مفاتيح السياسة.",
+    "description_en": "Disables the Widgets board and taskbar entry through policy keys.",
+    "tags": [
+      "widgets",
+      "taskbar",
+      "registry"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/9 Copilot.ps1": {
+    "title_en": "Copilot",
+    "description_ar": "احذف Copilot وعطّله عبر مفاتيح سياسة التسجيل في Windows.",
+    "description_en": "Uninstalls Copilot and disables it through policy registry keys.",
+    "tags": [
+      "copilot",
+      "ai",
+      "debloat"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/10 Gamemode.ps1": {
+    "title_en": "Game Mode",
+    "description_ar": "افتح خيار تفعيل Game Mode داخل تطبيق إعدادات Windows.",
+    "description_en": "Opens the Windows Game Mode toggle in Settings.",
+    "tags": [
+      "gaming",
+      "game-mode",
+      "settings"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/11 Pointer Precision.ps1": {
+    "title_en": "Pointer Precision",
+    "description_ar": "افتح خصائص الفأرة على تبويب خيارات المؤشر لضبط دقة الحركة.",
+    "description_en": "Opens mouse properties on the pointer options tab.",
+    "tags": [
+      "mouse",
+      "pointer",
+      "settings"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/12 Scaling.ps1": {
+    "title_en": "Display Scaling",
+    "description_ar": "افتح إعدادات القياس المتقدمة للعرض لضبط عوامل تكبير مخصّصة.",
+    "description_en": "Opens advanced display scaling settings for custom scale factors.",
+    "tags": [
+      "display",
+      "scaling",
+      "settings"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/13 Bloatware.ps1": {
+    "title_en": "Bloatware Removal",
+    "description_ar": "احذف تطبيقات UWP والميزات الاختيارية والتطبيقات القديمة مع خيارات إعادة التثبيت.",
+    "description_en": "Removes UWP apps, optional features, and legacy apps, with reinstall options.",
+    "tags": [
+      "debloat",
+      "uwp",
+      "cleanup"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/14 Bloatware Legacy Apps Check.ps1": {
+    "title_en": "Installed Legacy Apps Check",
+    "description_ar": "افتح Programs and Features واعرض حزم التطبيقات القديمة المثبّتة على الجهاز.",
+    "description_en": "Opens Programs and Features and lists installed legacy packages.",
+    "tags": [
+      "apps",
+      "inventory",
+      "diagnostics"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/15 Bloatware Legacy Features Check.ps1": {
+    "title_en": "Legacy Features Check",
+    "description_ar": "افتح ميزات Windows واعرض حالات الميزات عبر أداة DISM.",
+    "description_en": "Opens Windows Features and lists DISM feature states.",
+    "tags": [
+      "windows-features",
+      "dism",
+      "diagnostics"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/16 Bloatware UWP Apps Check.ps1": {
+    "title_en": "UWP Apps Check",
+    "description_ar": "افتح إعدادات التطبيقات المثبّتة واعرض كل حزم AppX الموجودة.",
+    "description_en": "Opens installed apps settings and lists all AppX packages.",
+    "tags": [
+      "uwp",
+      "apps",
+      "inventory"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/17 Bloatware UWP Features Check.ps1": {
+    "title_en": "UWP Features Check",
+    "description_ar": "افتح إعدادات الميزات الاختيارية واعرض حالات قدرات Windows المتاحة.",
+    "description_en": "Opens optional features settings and lists Windows capability states.",
+    "tags": [
+      "capabilities",
+      "windows-features",
+      "diagnostics"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/18 Bloatware TaskMgr Check.ps1": {
+    "title_en": "Task Manager Check",
+    "description_ar": "افتح Task Manager لمراجعة العمليات وتأثيرها على سرعة بدء التشغيل.",
+    "description_en": "Opens Task Manager for reviewing processes and startup impact.",
+    "tags": [
+      "task-manager",
+      "processes",
+      "diagnostics"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/19 Gamebar.ps1": {
+    "title_en": "Xbox Game Bar",
+    "description_ar": "احذف Game Bar وتطبيقات Xbox وGameInput وعطّل التسجيل عبر Game DVR.",
+    "description_en": "Uninstalls Game Bar, Xbox apps, and GameInput while disabling Game DVR capture.",
+    "tags": [
+      "gamebar",
+      "xbox",
+      "debloat"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/20 Edge & WebView.ps1": {
+    "title_en": "Edge & WebView",
+    "description_ar": "احذف Edge وWebView2 أو أعد تثبيتهما مع سياسات متصفح أكثر تشدّداً.",
+    "description_en": "Uninstalls Edge and WebView2, or reinstalls them with hardened browser policies.",
+    "tags": [
+      "edge",
+      "webview",
+      "debloat"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/21 Notepad Settings.ps1": {
+    "title_en": "Notepad Settings",
+    "description_ar": "اضبط تفضيلات Notepad الحديث عبر استيراد فرع تسجيل معدّل.",
+    "description_en": "Configures modern Notepad preferences by importing a modified settings hive.",
+    "tags": [
+      "notepad",
+      "settings",
+      "registry"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/22 Control Panel Settings.ps1": {
+    "title_en": "Control Panel Settings",
+    "description_ar": "طبّق إعدادات الخصوصية والأذونات والنسخ الاحتياطي والإشعارات في Control Panel.",
+    "description_en": "Applies Control Panel privacy, permission, backup, and notification settings.",
+    "tags": [
+      "control-panel",
+      "privacy",
+      "security"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/23 Sound.ps1": {
+    "title_en": "Sound Devices",
+    "description_ar": "افتح لوحة إعدادات أجهزة تشغيل الصوت وتسجيله في Windows.",
+    "description_en": "Opens the Windows sound playback and recording device panel.",
+    "tags": [
+      "audio",
+      "sound",
+      "settings"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/24 Loudness EQ.ps1": {
+    "title_en": "Loudness Equalization",
+    "description_ar": "أظهر تبويب التحسينات Enhancements لكل جهاز إخراج صوتي في النظام.",
+    "description_en": "Unhides the Enhancements tab for every audio render device.",
+    "tags": [
+      "audio",
+      "equalization",
+      "registry"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/25 Device Manager Power Savings & Wake.ps1": {
+    "title_en": "Device Power Savings & Wake",
+    "description_ar": "عطّل توفير الطاقة والاستيقاظ لأجهزة ACPI وHID وPCI وUSB في Device Manager.",
+    "description_en": "Disables ACPI, HID, PCI, and USB power saving and wake on all devices.",
+    "tags": [
+      "power",
+      "devices",
+      "acpi"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "6 Windows/26 Network Adapter Power Savings & Wake.ps1": {
+    "title_en": "Network Adapter Power & Wake",
+    "description_ar": "عطّل Ethernet الموفّر للطاقة وتوفير الطاقة والاستيقاظ عبر الشبكة في محوّلات الشبكة.",
+    "description_en": "Disables energy-efficient Ethernet, power saving, and wake-on-LAN on network adapters.",
+    "tags": [
+      "network",
+      "power",
+      "wake-on-lan"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "6 Windows/27 Network IPv4 Only.ps1": {
+    "title_en": "Network IPv4 Only",
+    "description_ar": "عطّل IPv6 وارتباطات الشبكة غير المستخدمة وأبقِ IPv4 وحده مفعّلاً.",
+    "description_en": "Disables IPv6 and unused network bindings, leaving only IPv4.",
+    "tags": [
+      "network",
+      "ipv4",
+      "adapter"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/28 Write Cache Buffer Flushing.ps1": {
+    "title_en": "Write Cache Buffer Flushing",
+    "description_ar": "عطّل تفريغ ذاكرة التخزين المؤقت للكتابة على جميع أقراص SCSI وNVMe.",
+    "description_en": "Disables write-cache buffer flushing on all SCSI and NVMe disks.",
+    "tags": [
+      "storage",
+      "disk",
+      "cache"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/29 Power Plan.ps1": {
+    "title_en": "Ultimate Power Plan",
+    "description_ar": "استورد خطة Ultimate Performance وعطّل النوم والسبات وإيقاف أنوية المعالج.",
+    "description_en": "Imports the Ultimate Performance plan and disables sleep, hibernate, and core parking.",
+    "tags": [
+      "power",
+      "power-plan",
+      "cpu"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/30 Timer Resolution.ps1": {
+    "title_en": "Timer Resolution",
+    "description_ar": "ثبّت خدمة دقة مؤقت 0.5 ms وفعّل الطلبات العامة لدقة المؤقت.",
+    "description_en": "Installs a 0.5 ms timer resolution service and enables global requests.",
+    "tags": [
+      "timer",
+      "latency",
+      "service"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/31 UAC.ps1": {
+    "title_en": "User Account Control",
+    "description_ar": "عطّل UAC أو أعد تفعيله بتعديل قيمة EnableLUA في تسجيل Windows.",
+    "description_en": "Disables or restores UAC by setting the EnableLUA registry value.",
+    "tags": [
+      "uac",
+      "security",
+      "registry"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "6 Windows/32 Core Isolation.ps1": {
+    "title_en": "Core Isolation & System Info",
+    "description_ar": "افتح System Information وصفحة أمان Core Isolation لعرض حالة العزل.",
+    "description_en": "Opens System Information and the Core Isolation security page.",
+    "tags": [
+      "core-isolation",
+      "security",
+      "vbs"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/33 Defender Optimize.ps1": {
+    "title_en": "Defender Optimization",
+    "description_ar": "عطّل حمايات Defender والفحوص المجدولة في الوضع الآمن أو أعد الإعدادات الافتراضية.",
+    "description_en": "Disables Defender protections and scheduled scans in safe mode, or restores defaults.",
+    "tags": [
+      "defender",
+      "security",
+      "safe-mode"
+    ],
+    "risk": "Medium",
+    "restart": true
+  },
+  "6 Windows/34 Autoruns Startup Tasks & Apps Check.ps1": {
+    "title_en": "Autoruns Startup Audit",
+    "description_ar": "امسح إدخالات ومهام بدء التشغيل التابعة لجهات خارجية ثم ثبّت Autoruns.",
+    "description_en": "Clears third-party startup entries and tasks, then installs Autoruns.",
+    "tags": [
+      "startup",
+      "autoruns",
+      "scheduled-tasks"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "6 Windows/35 Cleanup.ps1": {
+    "title_en": "System Cleanup",
+    "description_ar": "امسح المجلدات المؤقتة وWindows.old وذاكرة التحديثات ثم افتح Disk Cleanup.",
+    "description_en": "Clears temp folders, Windows.old, and update cache, then opens Disk Cleanup.",
+    "tags": [
+      "cleanup",
+      "temp",
+      "disk"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "6 Windows/36 Restore Point.ps1": {
+    "title_en": "Create Restore Point",
+    "description_ar": "أنشئ نقطة استعادة للنظام ثم افتح أداة System Restore.",
+    "description_en": "Creates a system restore point and opens System Restore.",
+    "tags": [
+      "restore-point",
+      "backup",
+      "recovery"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "7 Hardware/1 Scaling Higher No Accel.ps1": {
+    "title_en": "Scaling With No Acceleration",
+    "description_ar": "اضبط قياس DPI مخصّصاً من 100% إلى 350% مع سرعة مؤشر فأرة مطابقة.",
+    "description_en": "Sets custom DPI scaling from 100% to 350% with matching mouse curves.",
+    "tags": [
+      "dpi",
+      "scaling",
+      "mouse"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "7 Hardware/2 Background Polling Rate Cap.ps1": {
+    "title_en": "Background Polling Rate Cap",
+    "description_ar": "احذف حد 125 Hz لمعدل استطلاع الفأرة في الخلفية عبر تسجيل Windows.",
+    "description_en": "Removes the 125 Hz background mouse polling cap through registry.",
+    "tags": [
+      "mouse",
+      "polling-rate",
+      "registry"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "7 Hardware/3 Mouse Polling Rate Test.ps1": {
+    "title_en": "Mouse Polling Rate Test",
+    "description_ar": "ثبّت أداة Mouse Movement Recorder لقياس معدل استطلاع الفأرة.",
+    "description_en": "Installs Mouse Movement Recorder to measure mouse polling rate.",
+    "tags": [
+      "mouse",
+      "polling-rate",
+      "benchmark"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "7 Hardware/4 Controller Overclock.ps1": {
+    "title_en": "Controller Overclock",
+    "description_ar": "ثبّت سواق hidusbf لرفع معدل استطلاع وحدة التحكم عبر USB.",
+    "description_en": "Installs the hidusbf driver to overclock controller polling rates.",
+    "tags": [
+      "controller",
+      "hidusbf",
+      "usb"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "7 Hardware/5 Controller Polling Rate Test.ps1": {
+    "title_en": "Controller Polling Rate Test",
+    "description_ar": "ثبّت أداة Gamepadla لقياس معدل استطلاع إشارات وحدة التحكم.",
+    "description_en": "Installs the Gamepadla polling tool for measuring controller polling rate.",
+    "tags": [
+      "controller",
+      "polling-rate",
+      "benchmark"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "7 Hardware/6 Monitor Optimization.ps1": {
+    "title_en": "Monitor Optimization",
+    "description_ar": "افتح اختبار UFO لمعدل الإطارات واطبع توصيات ضبط الشاشة.",
+    "description_en": "Opens a UFO frame-rate test and prints monitor tuning recommendations.",
+    "tags": [
+      "monitor",
+      "refresh-rate",
+      "display"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "7 Hardware/7 Network Bufferbloat Test.ps1": {
+    "title_en": "Network Bufferbloat Test",
+    "description_ar": "افتح صفحة اختبار Bufferbloat من Waveform لفحص زمن استجابة الشبكة.",
+    "description_en": "Opens the Waveform bufferbloat test page for network latency checks.",
+    "tags": [
+      "network",
+      "bufferbloat",
+      "benchmark"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "7 Hardware/8 PC Build Guide.ps1": {
+    "title_en": "PC Build Guide",
+    "description_ar": "افتح قائمة تجميع الحاسوب المحفوظة للمؤلف على موقع PCPartPicker.",
+    "description_en": "Opens the author's saved PCPartPicker PC build list.",
+    "tags": [
+      "hardware",
+      "pc-build",
+      "reference"
+    ],
+    "risk": "Low",
+    "restart": false
+  },
+  "8 Advanced/1 Defender.ps1": {
+    "title_en": "Windows Defender",
+    "description_ar": "عطّل خدمات Defender وسواقاته وحماياته في الوضع الآمن أو أعد تفعيلها.",
+    "description_en": "Disables or re-enables Defender services, drivers, and protections using safe mode.",
+    "tags": [
+      "defender",
+      "security",
+      "safe-mode"
+    ],
+    "risk": "High",
+    "restart": true
+  },
+  "8 Advanced/2 Firewall.ps1": {
+    "title_en": "Windows Firewall",
+    "description_ar": "عطّل Firewall في Windows أو فعّله لملفي الشبكة العام والخاص.",
+    "description_en": "Disables or enables Windows Firewall for public and private profiles.",
+    "tags": [
+      "firewall",
+      "network",
+      "security"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "8 Advanced/3 Spectre Meltdown.ps1": {
+    "title_en": "Spectre & Meltdown Mitigation",
+    "description_ar": "عطّل تحصينات Spectre وMeltdown في النواة أو أعدها إلى وضعها الافتراضي.",
+    "description_en": "Disables or restores Spectre and Meltdown kernel mitigations.",
+    "tags": [
+      "spectre",
+      "mitigations",
+      "cpu"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "8 Advanced/4 Data Execution Prevention.ps1": {
+    "title_en": "Data Execution Prevention",
+    "description_ar": "اضبط bcdedit nx على AlwaysOff لتعطيل DEP أو احذف الإعداد لاستعادته.",
+    "description_en": "Sets bcdedit nx to AlwaysOff or removes it to restore DEP.",
+    "tags": [
+      "dep",
+      "bcdedit",
+      "security"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "8 Advanced/5 File Download Security Warning.ps1": {
+    "title_en": "File Download Security Warning",
+    "description_ar": "عطّل تحذير الأمان عند تنزيل الملفات في مناطق Internet Explorer.",
+    "description_en": "Disables the file download security warning for Internet Explorer zones.",
+    "tags": [
+      "security",
+      "downloads",
+      "internet-explorer"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "8 Advanced/6 MMAgent Features.ps1": {
+    "title_en": "MMAgent Features",
+    "description_ar": "عطّل الجلب المسبق والتشغيل المسبق وواجهة العمليات ودمج الصفحات في MMAgent.",
+    "description_en": "Disables prefetching, prelaunch, operation API, and page combining in MMAgent.",
+    "tags": [
+      "memory",
+      "prefetch",
+      "mmagent"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "8 Advanced/7 ReBar Force.ps1": {
+    "title_en": "Resizable BAR Force",
+    "description_ar": "افرض Resizable BAR أو أوقفه عالمياً عبر ملف تعريف في NVIDIA Profile Inspector.",
+    "description_en": "Forces resizable BAR on or off globally through an NVIDIA Profile Inspector profile.",
+    "tags": [
+      "rebar",
+      "nvidia",
+      "profile-inspector"
+    ],
+    "risk": "Medium",
+    "restart": true
+  },
+  "8 Advanced/8 Smt Ht.ps1": {
+    "title_en": "SMT & Hyper-Threading Off",
+    "description_ar": "شغّل لعبة مع تعطيل SMT وHyper-Threading عبر ضبط ارتباط المعالج.",
+    "description_en": "Launches a game with SMT and hyper-threading disabled through processor affinity.",
+    "tags": [
+      "cpu",
+      "affinity",
+      "smt"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "8 Advanced/9 Core 1 Thread 1.ps1": {
+    "title_en": "Core 1 Thread 1 Off",
+    "description_ar": "شغّل لعبة مع استبعاد Core 1 وThread 1 عبر ضبط ارتباط المعالج.",
+    "description_en": "Runs a game with core 1 and thread 1 excluded through affinity.",
+    "tags": [
+      "cpu",
+      "affinity",
+      "gaming"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "8 Advanced/10 Priority.ps1": {
+    "title_en": "Process Priority",
+    "description_ar": "غيّر أولوية المعالج للعبة مؤقتاً لاختبار أثرها على الأداء.",
+    "description_en": "Temporarily changes a game's CPU priority class for testing.",
+    "tags": [
+      "cpu",
+      "priority",
+      "gaming"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "8 Advanced/11 Mpo.ps1": {
+    "title_en": "Multiplane Overlay",
+    "description_ar": "فعّل MPO أو عطّله مع تحسينات الألعاب بنمط النافذة في DWM.",
+    "description_en": "Enables or disables multiplane overlay and windowed game optimizations.",
+    "tags": [
+      "dwm",
+      "overlay",
+      "gpu"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "8 Advanced/12 Hardware Legacy Flip.ps1": {
+    "title_en": "Hardware Legacy Flip",
+    "description_ar": "حوّل سلوك ملء الشاشة بين الوضع الافتراضي FSO وHardware Legacy Flip.",
+    "description_en": "Switches fullscreen behavior between FSO default and hardware legacy flip.",
+    "tags": [
+      "fullscreen",
+      "dwm",
+      "gaming"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "8 Advanced/13 Hardware Composed Independent Flip.ps1": {
+    "title_en": "Composed Independent Flip",
+    "description_ar": "افرض Hardware Composed Independent Flip عبر مفتاح جدولة الرسوميات في DWM.",
+    "description_en": "Forces hardware composed independent flip through the graphics scheduler key.",
+    "tags": [
+      "flip",
+      "dwm",
+      "gpu"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "8 Advanced/14 Ulps.ps1": {
+    "title_en": "AMD ULPS",
+    "description_ar": "فعّل حالة الطاقة المنخفضة جداً ULPS من AMD أو عطّلها على محوّلات العرض.",
+    "description_en": "Enables or disables AMD ultra low power state on display adapters.",
+    "tags": [
+      "amd",
+      "gpu",
+      "power-state"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "8 Advanced/15 Driver Whql Secure Boot Bypass.ps1": {
+    "title_en": "WHQL Secure Boot Bypass",
+    "description_ar": "اضبط قيمة سياسة WHQLSettings لتجاوز توقيع السواقات في Secure Boot.",
+    "description_en": "Sets the WHQLSettings policy value to bypass secure boot driver signing.",
+    "tags": [
+      "driver",
+      "secure-boot",
+      "whql"
+    ],
+    "risk": "High",
+    "restart": false
+  },
+  "8 Advanced/16 Keyboard Shortcuts.ps1": {
+    "title_en": "Keyboard Shortcuts",
+    "description_ar": "عطّل اختصارات مفتاح Windows ومفاتيح الوسائط وأعد تعيين Esc إلى مفتاح يساوي.",
+    "description_en": "Disables Windows key hotkeys and media keys, rebinding Esc to equals.",
+    "tags": [
+      "keyboard",
+      "hotkeys",
+      "registry"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "8 Advanced/17 Services.ps1": {
+    "title_en": "Windows Services",
+    "description_ar": "عطّل مجموعة كبيرة من خدمات Windows أو أعد أنواع بدء تشغيلها الافتراضية.",
+    "description_en": "Disables a large set of Windows services or restores default startup types.",
+    "tags": [
+      "services",
+      "debloat",
+      "safe-mode"
+    ],
+    "risk": "High",
+    "restart": true
+  },
+  "8 Advanced/18 Start Search Shell Mobsync.ps1": {
+    "title_en": "Start Search Shell Mobsync",
+    "description_ar": "عطّل عمليات UWP Search وShellExperienceHost وStartMenuExperienceHost وأداة مزامنة mobsync.",
+    "description_en": "Disables UWP Search, ShellExperienceHost, StartMenuExperienceHost, and mobsync processes.",
+    "tags": [
+      "search",
+      "shell",
+      "debloat"
+    ],
+    "risk": "Medium",
+    "restart": false
+  },
+  "8 Advanced/19 NVME Faster Driver.ps1": {
+    "title_en": "NVMe Faster Driver",
+    "description_ar": "فعّل أعلام ميزات سواق NVMe الجديد في Windows وإدخالات الإقلاع الآمن.",
+    "description_en": "Enables new Windows NVMe driver feature flags and safe boot entries.",
+    "tags": [
+      "nvme",
+      "storage",
+      "driver"
+    ],
+    "risk": "Medium",
+    "restart": false
+  }
+}
