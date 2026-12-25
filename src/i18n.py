@@ -255,6 +255,14 @@ _STRINGS: dict[str, dict[str, str]] = {
         "ar": "هذا السكربت عالي الخطورة ويمكن أن يغيّر إعدادات أمان أو نظام أساسية.",
         "en": "This script is high risk and can change core security or system settings.",
     },
+    "dialog.run.restore": {
+        "ar": "أنشئ نقطة استعادة قبل التشغيل (موصى به)",
+        "en": "Create a restore point first (recommended)",
+    },
+    "dialog.run.downloads": {
+        "ar": "هذا السكربت ينزّل ملفات من الإنترنت ويشغّلها بصلاحيات المسؤول، ومعظم السكربتات لا تتحقق من سلامة الملفات.",
+        "en": "This script downloads files from the internet and runs with administrator rights; most scripts do not verify what they download.",
+    },
     "dialog.run.ack": {
         "ar": "أفهم المخاطر وأتحمّل المسؤولية",
         "en": "I understand the risk and take responsibility",

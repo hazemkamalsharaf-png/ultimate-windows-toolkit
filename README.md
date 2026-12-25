@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![PyQt6](https://img.shields.io/badge/PyQt6-6.6%2B-41CD52?logo=qt&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-38%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-44%20passing-brightgreen)
 ![License](https://img.shields.io/badge/license-GPL--3.0-blue)
 
 المستودع: <https://github.com/hazemkamalsharaf-png/ultimate-windows-toolkit>
@@ -55,6 +55,8 @@
 
 **الإجراءات**
 - **تشغيل** في نافذة PowerShell (تأكيد إجباري، ومربع موافقة إضافي للسكربتات عالية الخطورة).
+- **نقطة استعادة** قبل أي سكربت عالي الخطورة (مفعّلة افتراضياً)، ولو فشل إنشاؤها يسألك قبل المتابعة.
+- **تنبيه** قبل تشغيل أي سكربت ينزّل ملفات من الإنترنت.
 - **نسخ الكود** إلى الحافظة، **حفظ نسخة** في أي مكان (الافتراضي `output/`)، و**إظهار الملف** في المستكشف.
 - إشعارات (Toast) غير معطِّلة بدل صناديق الرسائل المزعجة.
 
@@ -157,11 +159,11 @@ build.bat
 ```bat
 pip install pyinstaller
 python -m PyInstaller --noconfirm --clean --windowed --onefile --name "UltimateScripts" ^
-  --icon "assets\icon.ico" --add-data "data;data" --add-data "metadata.json;." main.py
+  --icon "assets\icon.ico" --add-data "data;data" --add-data "assets;assets" --add-data "metadata.json;." main.py
 ```
 
 الناتج: `dist\UltimateScripts.exe`. يُستخرج `data/` و`metadata.json` من الحزمة، بينما تُكتب
-النسخ المحفوظة والسجلات بجانب الملف التنفيذي.
+النسخ المحفوظة والسجلات في `%LOCALAPPDATA%\UltimateScripts`، لأن `Program Files` لا يسمح بالكتابة.
 
 ## الاختبارات
 
@@ -169,7 +171,7 @@ python -m PyInstaller --noconfirm --clean --windowed --onefile --name "UltimateS
 python -m unittest discover -s tests -v
 ```
 
-أو `test.bat`. تغطي الاختبارات (38 اختباراً): اكتشاف 104 سكربت، البحث العربي والإنجليزي،
+أو `test.bat`. تغطي الاختبارات (44 اختباراً): اكتشاف 104 سكربت، البحث العربي والإنجليزي،
 الفلاتر والترتيب، فتح لوحة التفاصيل لكل سكربت، تلوين الكود، الثيم واللغة، حفظ الإعدادات،
 تخطيط الشبكة والهيدر، وخلوّ ملف الأنماط من أخطاء QSS.
 
@@ -187,7 +189,7 @@ python tools\capture_screens.py
 | المشكلة | الحل |
 |---|---|
 | «لم يتم العثور على مجلد السكربتات» | تأكد من وجود `data/` بجانب `main.py` أو استخدم `--data-dir` |
-| التطبيق لا يفتح | راجع `logs\app.log` — يسجّل كل خطأ وكل تحذير من Qt |
+| التطبيق لا يفتح | راجع `logs\app.log` (وفي نسخة الـ exe: `%LOCALAPPDATA%\UltimateScripts\logs`) — يسجّل كل خطأ وكل تحذير من Qt |
 | سكربت لا يعمل | السكربتات تطلب صلاحيات المسؤول بنفسها؛ وافق على نافذة UAC |
 | الحروف العربية غير متصلة | تأكد من تثبيت خط Segoe UI (موجود افتراضياً في ويندوز 10/11) |
 | نسيت الإعدادات القديمة | شغّل `python main.py --reset-settings` |

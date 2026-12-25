@@ -38,7 +38,7 @@ from .widgets.header import HeaderBar
 from .widgets.sidebar import ALL_KEY, FAVORITES_KEY, Sidebar
 from .widgets.toolbar import FilterBar
 
-APP_VERSION = "2.0"
+APP_VERSION = "2.1"
 
 
 class MainWindow(QMainWindow):
@@ -419,7 +419,7 @@ class MainWindow(QMainWindow):
         dialog = RunDialog(script, self.palette_tokens, self)
         dialog.review_requested.connect(lambda: self._show_code(script))
         if dialog.exec() == QDialog.DialogCode.Accepted:
-            ok, error = actions.launch_script(script)
+            ok, error = actions.launch_script(script, dialog.restore_point)
             if ok:
                 self._toast(i18n.t("toast.run"), "success")
             else:

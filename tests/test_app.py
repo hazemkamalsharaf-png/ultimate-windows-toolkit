@@ -500,6 +500,70 @@ class UltimateGuiTests(unittest.TestCase):
             self.assertIsInstance(entry["tags"], list, path)
             self.assertIsInstance(entry["restart"], bool, path)
 
+    # ── safety ────────────────────────────────────────────────────
+    def test_internet_flag_is_detected(self) -> None:
+        flags = {s.rel_path: s.flags for s in self.library.scripts}
+        self.assertTrue(flags["7 Hardware/4 Controller Overclock.ps1"]["internet"])
+        self.assertTrue(flags["7 Hardware/4 Controller Overclock.ps1"]["downloads"])
+        self.assertFalse(flags["6 Windows/31 UAC.ps1"]["internet"])
+        self.assertGreaterEqual(sum(f["internet"] for f in flags.values()), 20)
+
+    def test_scripts_that_weaken_protection_are_high_risk(self) -> None:
+        import re
+
+        weakens = re.compile(
+            r"TamperProtection|DisableAntiSpyware|EnableLUA|Disable-BitLocker"
+            r"|CacheIsPowerProtected|DisableSecuritySettingsCheck",
+            re.IGNORECASE,
+        )
+        found = [s for s in self.library.scripts if weakens.search(s.code)]
+        self.assertGreaterEqual(len(found), 5)
+        for script in found:
+            self.assertEqual(script.risk, "High", script.rel_path)
+
+    def test_restore_point_is_offered_only_for_high_risk(self) -> None:
+        high = next(s for s in self.library.scripts if s.risk == "High")
+        low = next(s for s in self.library.scripts if s.risk == "Low")
+        dialog = RunDialog(high, get_palette("dark"))
+        self.assertTrue(dialog.restore_point)
+        dialog._restore.setChecked(False)
+        self.assertFalse(dialog.restore_point)
+        dialog.deleteLater()
+        dialog = RunDialog(low, get_palette("dark"))
+        self.assertFalse(dialog.restore_point)
+        dialog.deleteLater()
+
+    def test_launch_command(self) -> None:
+        import base64
+        import re
+
+        path = r"C:\It's here\1 A & B.ps1"
+        self.assertEqual(actions.build_launch_command(path)[-2:], ["-File", path])
+        outer = actions.build_launch_command(path, restore_point=True)[-1]
+        encoded = re.search(r"-EncodedCommand (\S+?)'", outer).group(1)
+        inner = base64.b64decode(encoded).decode("utf-16-le")
+        self.assertIn(r"'C:\It''s here\1 A & B.ps1'", inner)
+        self.assertLess(inner.index("Checkpoint-Computer"), inner.index("-File $script"))
+        # Windows limits a command line to 32,767 characters.
+        self.assertLess(len(outer), 30000)
+
+    def test_frozen_build_writes_outside_program_files(self) -> None:
+        from unittest import mock
+
+        script = self.library.scripts[0]
+        with mock.patch.object(sys, "frozen", True, create=True), mock.patch.dict(
+            os.environ, {"LOCALAPPDATA": self.temp_dir}
+        ):
+            root = actions.writable_root()
+            copy = actions._stable_path(script)
+        self.assertEqual(root, os.path.join(self.temp_dir, "UltimateScripts"))
+        self.assertTrue(copy.startswith(root))
+        self.assertTrue(os.path.isfile(copy))
+
+    def test_build_bundles_the_window_icon(self) -> None:
+        with open(os.path.join(ROOT, "build.bat"), encoding="utf-8") as handle:
+            self.assertIn("assets;assets", handle.read())
+
     def test_save_copy_is_byte_identical(self) -> None:
         script = self.library.scripts[0]
         destination = os.path.join(self.temp_dir, "copy.ps1")

@@ -227,15 +227,22 @@ def _detect_flags(code: str) -> dict[str, bool]:
         or re.search(r"-Verb\s+RunAs", head, re.IGNORECASE)
         or re.search(r"#.*run as admin", head, re.IGNORECASE)
     )
-    needs_internet = bool(
-        re.search(r"Test-Connection|Invoke-WebRequest|Invoke-RestMethod|Start-BitsTransfer", lower)
+    # ``lower`` is lower-case, so every pattern below must be lower-case too.
+    downloads = bool(
+        re.search(
+            r"\b(?:iwr|irm|invoke-webrequest|invoke-restmethod|start-bitstransfer"
+            r"|webclient|downloadfile)\b",
+            lower,
+        )
     )
+    needs_internet = downloads or "test-connection" in lower
     restarts = bool(
-        re.search(r"shutdown(\.exe)?\s+/(r|l|s)\b|Restart-Computer|/fw\b", lower)
+        re.search(r"\bshutdown(\.exe)?\s+[/-](r|l|s)\b|restart-computer|/fw\b", lower)
     )
     return {
         "admin": needs_admin,
         "internet": needs_internet,
+        "downloads": downloads,
         "restart": restarts,
     }
 
