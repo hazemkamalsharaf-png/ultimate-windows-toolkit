@@ -60,11 +60,21 @@ class RunDialog(QDialog):
         )
         layout.addWidget(path)
 
+        if self._script.flags.get("downloads"):
+            download = Callout(self._palette, self)
+            download.set_text(i18n.t("dialog.run.downloads"))
+            layout.addWidget(download)
+
         self._ack: Optional[QCheckBox] = None
+        self._restore: Optional[QCheckBox] = None
         if self._script.risk == "High":
             warning = Callout(self._palette, self)
             warning.set_text(i18n.t("dialog.run.high"))
             layout.addWidget(warning)
+
+            self._restore = QCheckBox(i18n.t("dialog.run.restore"), self)
+            self._restore.setChecked(True)
+            layout.addWidget(self._restore)
 
             self._ack = QCheckBox(i18n.t("dialog.run.ack"), self)
             self._ack.setChecked(False)
@@ -99,6 +109,11 @@ class RunDialog(QDialog):
         buttons.addWidget(self._run_btn)
 
         layout.addLayout(buttons)
+
+    @property
+    def restore_point(self) -> bool:
+        """Whether a restore point must be created before the script runs."""
+        return self._restore is not None and self._restore.isChecked()
 
     def _on_ack_toggled(self, checked: bool) -> None:
         self._run_btn.setEnabled(checked)

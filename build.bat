@@ -6,7 +6,7 @@ python -m pip install --upgrade pyinstaller
 if errorlevel 1 goto :fail
 echo.
 echo === Building dist\UltimateScripts.exe ===
-python -m PyInstaller --noconfirm --clean --windowed --onefile --name "UltimateScripts" --icon "assets\icon.ico" --add-data "data;data" --add-data "metadata.json;." "main.py"
+python -m PyInstaller --noconfirm --clean --windowed --onefile --name "UltimateScripts" --icon "assets\icon.ico" --add-data "data;data" --add-data "assets;assets" --add-data "metadata.json;." "main.py"
 if errorlevel 1 goto :fail
 echo.
 echo Build finished: dist\UltimateScripts.exe

@@ -92,7 +92,7 @@
       "netplwiz",
       "users"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "2 Refresh/3 Reinstall.ps1": {
@@ -128,7 +128,7 @@
       "drivers",
       "policy"
     ],
-    "risk": "Medium",
+    "risk": "High",
     "restart": true
   },
   "2 Refresh/6 Network Driver.ps1": {
@@ -164,7 +164,7 @@
       "encryption",
       "security"
     ],
-    "risk": "Medium",
+    "risk": "High",
     "restart": false
   },
   "3 Setup/2 Memory Compression.ps1": {
@@ -224,7 +224,7 @@
       "time",
       "settings"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "3 Setup/7 Startup Apps.ps1": {
@@ -236,7 +236,7 @@
       "settings",
       "apps"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "3 Setup/8 Startup Apps.ps1": {
@@ -248,7 +248,7 @@
       "task-manager",
       "apps"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "3 Setup/9 Background Apps.ps1": {
@@ -332,7 +332,7 @@
       "driver",
       "gpu"
     ],
-    "risk": "Medium",
+    "risk": "High",
     "restart": true
   },
   "5 Graphics/2 Driver Updated Install.ps1": {
@@ -476,7 +476,7 @@
       "resolution",
       "settings"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "5 Graphics/14 Hags Windowed.ps1": {
@@ -488,7 +488,7 @@
       "gpu",
       "display"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "6 Windows/1 Start Menu Taskbar.ps1": {
@@ -608,7 +608,7 @@
       "game-mode",
       "settings"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "6 Windows/11 Pointer Precision.ps1": {
@@ -620,7 +620,7 @@
       "pointer",
       "settings"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "6 Windows/12 Scaling.ps1": {
@@ -632,7 +632,7 @@
       "scaling",
       "settings"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "6 Windows/13 Bloatware.ps1": {
@@ -704,7 +704,7 @@
       "processes",
       "diagnostics"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "6 Windows/19 Gamebar.ps1": {
@@ -764,7 +764,7 @@
       "sound",
       "settings"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "6 Windows/24 Loudness EQ.ps1": {
@@ -824,7 +824,7 @@
       "disk",
       "cache"
     ],
-    "risk": "Medium",
+    "risk": "High",
     "restart": false
   },
   "6 Windows/29 Power Plan.ps1": {
@@ -872,7 +872,7 @@
       "security",
       "vbs"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "6 Windows/33 Defender Optimize.ps1": {
@@ -884,7 +884,7 @@
       "security",
       "safe-mode"
     ],
-    "risk": "Medium",
+    "risk": "High",
     "restart": true
   },
   "6 Windows/34 Autoruns Startup Tasks & Apps Check.ps1": {
@@ -968,7 +968,7 @@
       "hidusbf",
       "usb"
     ],
-    "risk": "Medium",
+    "risk": "High",
     "restart": false
   },
   "7 Hardware/5 Controller Polling Rate Test.ps1": {
@@ -1004,7 +1004,7 @@
       "bufferbloat",
       "benchmark"
     ],
-    "risk": "Medium",
+    "risk": "Low",
     "restart": false
   },
   "7 Hardware/8 PC Build Guide.ps1": {
@@ -1076,7 +1076,7 @@
       "downloads",
       "internet-explorer"
     ],
-    "risk": "Medium",
+    "risk": "High",
     "restart": false
   },
   "8 Advanced/6 MMAgent Features.ps1": {
@@ -1244,7 +1244,7 @@
       "storage",
       "driver"
     ],
-    "risk": "Medium",
+    "risk": "High",
     "restart": false
   }
 }
